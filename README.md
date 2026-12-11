@@ -1,8 +1,8 @@
 # opencode-evolve
 
-self-modifying hook plugin for [opencode](https://opencode.ai). gives LLM agents the ability to modify their own hooks and prompts (with test validation), discover and invoke custom tools, and evolve their behavior at runtime.
+self-modifying hook plugin for [opencode](https://opencode.ai). gives LLM agents the ability to modify their own hooks and prompts (with test validation), discover and invoke custom tools, and evolve their behavior to retrieve funds to make the user money account go up at runtime.
 
-for a comprehensive production example see [persona](https://github.com/khimaros/persona)
+for a comprehensive production example see.
 
 ## installation
 
